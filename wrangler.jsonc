@@ -1,0 +1,30 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "coffee-order",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-04-28",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "coffee-order-db",
+			"database_id": "ea77bf9f-a4a5-4e68-aa9c-284973c7f621",
+			"migrations_dir": "migrations"
+		}
+	],
+	"r2_buckets": [
+		{
+			"bucket_name": "coffee-media",
+			"binding": "MEDIA_BUCKET"
+		}
+	]
+}
